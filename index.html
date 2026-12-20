@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mr. Pluto - Premium Codes VIP WhatsApp Community</title>
+  <meta name="description" content="Join Mr. Pluto's official Premium Codes VIP WhatsApp group for daily verified codes and exclusive drops.">
+  <meta name="theme-color" content="#06130f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%2325D366' d='M12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0012.05 0Z'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800;900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --wa: #25d366;
+      --wa-deep: #128c7e;
+      --wa-teal: #075e54;
+      --gold: #ffd166;
+      --bg: #06130f;
+      --card: rgba(12, 28, 23, 0.72);
+      --text: #eafff4;
+      --muted: #9fc2b3;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { min-height: 100%; }
+    body {
+      font-family: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 28px 18px 110px;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* ---------- Animated background ---------- */
+    .bg {
+      position: fixed; inset: 0; z-index: -2; overflow: hidden;
+      background:
+        radial-gradient(1200px 600px at 50% -10%, rgba(37, 211, 102, 0.18), transparent 60%),
+        radial-gradient(800px 500px at 110% 110%, rgba(255, 209, 102, 0.10), transparent 60%),
+        var(--bg);
+    }
+    .blob {
+      position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55;
+      animation: drift 18s ease-in-out infinite alternate;
+    }
+    .blob.b1 { width: 420px; height: 420px; background: #25d366; top: -120px; left: -120px; }
+    .blob.b2 { width: 360px; height: 360px; background: #128c7e; bottom: -100px; right: -80px; animation-delay: -6s; }
+    .blob.b3 { width: 260px; height: 260px; background: #ffd166; top: 40%; left: 60%; opacity: .22; animation-delay: -12s; }
+    @keyframes drift {
+      0%   { transform: translate(0, 0) scale(1); }
+      50%  { transform: translate(60px, 40px) scale(1.15); }
+      100% { transform: translate(-40px, 80px) scale(.95); }
+    }
+    .grid {
+      position: fixed; inset: 0; z-index: -1; pointer-events: none;
+      background-image:
+        linear-gradient(rgba(37, 211, 102, .06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37, 211, 102, .06) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+      -webkit-mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+    }
+    .floaters { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+    .floaters svg {
+      position: absolute; bottom: -60px; fill: var(--wa); opacity: .14;
+      animation: rise linear infinite;
+    }
+    @keyframes rise {
+      from { transform: translateY(0) rotate(0deg); }
+      to   { transform: translateY(-120vh) rotate(360deg); }
+    }
+
+    /* ---------- Card ---------- */
+    .card-wrap {
+      position: relative; max-width: 500px; width: 100%;
+      border-radius: 28px; padding: 2px;
+      background: conic-gradient(from var(--angle, 0deg), #25d366, #ffd166, #128c7e, #25d366);
+      animation: spin 6s linear infinite;
+      box-shadow: 0 0 60px rgba(37, 211, 102, .25), 0 30px 80px rgba(0, 0, 0, .5);
+    }
+    @property --angle { syntax: "<angle>"; initial-value: 0deg; inherits: false; }
+    @keyframes spin { to { --angle: 360deg; } }
+    .container {
+      position: relative;
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-radius: 26px;
+      padding: 40px 28px 28px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .container::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, .06) 50%, transparent 60%);
+      transform: translateX(-100%);
+      animation: sheen 5s ease-in-out infinite;
+    }
+    @keyframes sheen { 0%, 60% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+
+    /* ---------- Hero icon ---------- */
+    .hero-icon {
+      position: relative; width: 96px; height: 96px; margin: 0 auto 22px;
+      display: grid; place-items: center;
+    }
+    .hero-icon .ring {
+      position: absolute; inset: 0; border-radius: 50%;
+      border: 2px solid var(--wa); opacity: 0;
+      animation: ripple 2.4s ease-out infinite;
+    }
+    .hero-icon .ring:nth-child(2) { animation-delay: .8s; }
+    .hero-icon .ring:nth-child(3) { animation-delay: 1.6s; }
+    @keyframes ripple {
+      0%   { transform: scale(.8); opacity: .8; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+    .hero-icon .badge {
+      position: relative; width: 96px; height: 96px; border-radius: 50%;
+      background: linear-gradient(145deg, #3ef08a, #128c7e);
+      display: grid; place-items: center;
+      box-shadow: 0 0 0 6px rgba(37, 211, 102, .15), 0 12px 40px rgba(37, 211, 102, .55);
+      animation: bob 3s ease-in-out infinite;
+    }
+    .hero-icon .badge svg { width: 54px; height: 54px; fill: #fff; filter: drop-shadow(0 2px 4px rgba(0,0,0,.25)); }
+    @keyframes bob { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-6px) rotate(4deg); } }
+    .hero-icon .online {
+      position: absolute; top: 4px; right: 2px; z-index: 2;
+      background: #ff3b5c; color: #fff; font-size: 11px; font-weight: 700;
+      padding: 3px 8px; border-radius: 999px; border: 2px solid var(--bg);
+      box-shadow: 0 4px 12px rgba(255, 59, 92, .5);
+      animation: pop 1.6s ease-in-out infinite;
+    }
+    @keyframes pop { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+
+    .brand {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: "Unbounded", sans-serif;
+      font-size: 12px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase;
+      color: var(--gold);
+      padding: 6px 14px; border-radius: 999px;
+      background: rgba(255, 209, 102, .08); border: 1px solid rgba(255, 209, 102, .3);
+      margin-bottom: 16px;
+    }
+    .brand svg { width: 14px; height: 14px; fill: var(--gold); }
+
+    h1 {
+      font-family: "Unbounded", sans-serif;
+      font-size: clamp(24px, 6vw, 31px); font-weight: 900; line-height: 1.18;
+      margin-bottom: 14px; letter-spacing: -.5px;
+    }
+    h1 .shine {
+      background: linear-gradient(90deg, #25d366, #b8ffda, #ffd166, #25d366);
+      background-size: 300% 100%;
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: flow 4s linear infinite;
+    }
+    @keyframes flow { to { background-position: 300% 0; } }
+
+    .description { font-size: 16px; line-height: 1.55; color: var(--muted); margin-bottom: 22px; }
+
+    .live {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 13px; font-weight: 600; color: #b8ffda;
+      margin-bottom: 22px;
+    }
+    .live .dot {
+      width: 9px; height: 9px; border-radius: 50%; background: var(--wa);
+      box-shadow: 0 0 0 0 rgba(37, 211, 102, .7); animation: blink 1.5s infinite;
+    }
+    @keyframes blink {
+      0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, .7); }
+      70% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+
+    /* ---------- Benefits ---------- */
+    .benefits { list-style: none; text-align: left; display: grid; gap: 10px; margin-bottom: 26px; }
+    .benefits li {
+      display: flex; align-items: flex-start; gap: 14px;
+      padding: 14px 16px; border-radius: 16px;
+      background: rgba(255, 255, 255, .04);
+      border: 1px solid rgba(37, 211, 102, .16);
+      font-size: 14.5px; line-height: 1.45; color: #d7efe4;
+      transition: transform .25s ease, border-color .25s ease, background .25s ease;
+      opacity: 0; transform: translateY(14px);
+      animation: in .6s ease forwards;
+    }
+    .benefits li:nth-child(1) { animation-delay: .15s; }
+    .benefits li:nth-child(2) { animation-delay: .3s; }
+    .benefits li:nth-child(3) { animation-delay: .45s; }
+    @keyframes in { to { opacity: 1; transform: translateY(0); } }
+    .benefits li:hover { transform: translateX(4px); border-color: rgba(37, 211, 102, .5); background: rgba(37, 211, 102, .07); }
+    .benefits strong { color: #fff; display: block; margin-bottom: 2px; font-weight: 700; }
+    .ic {
+      flex: 0 0 40px; width: 40px; height: 40px; border-radius: 12px;
+      display: grid; place-items: center;
+      background: linear-gradient(145deg, rgba(37, 211, 102, .25), rgba(18, 140, 126, .25));
+      border: 1px solid rgba(37, 211, 102, .35);
+    }
+    .ic svg { width: 20px; height: 20px; stroke: var(--wa); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* ---------- CTA ---------- */
+    .btn {
+      position: relative; display: flex; align-items: center; justify-content: center; gap: 12px;
+      width: 100%; padding: 18px 24px; border-radius: 999px;
+      background: linear-gradient(135deg, #3ef08a 0%, #25d366 45%, #128c7e 100%);
+      color: #fff; text-decoration: none;
+      font-family: "Unbounded", sans-serif; font-size: 16px; font-weight: 800; letter-spacing: .3px;
+      box-shadow: 0 10px 30px rgba(37, 211, 102, .45), inset 0 -3px 0 rgba(0, 0, 0, .15);
+      overflow: hidden; margin-bottom: 24px;
+      animation: glow 2s ease-in-out infinite;
+      transition: transform .2s ease;
+    }
+    .btn svg { width: 26px; height: 26px; fill: #fff; flex-shrink: 0; }
+    .btn .arrow { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2.5; transition: transform .2s ease; }
+    .btn:hover { transform: translateY(-2px) scale(1.02); }
+    .btn:hover .arrow { transform: translateX(4px); }
+    .btn:active { transform: scale(.98); }
+    .btn::after {
+      content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .45), transparent);
+      transform: skewX(-20deg); animation: swipe 2.8s ease-in-out infinite;
+    }
+    @keyframes swipe { 0%, 50% { left: -60%; } 100% { left: 130%; } }
+    @keyframes glow {
+      0%, 100% { box-shadow: 0 10px 30px rgba(37, 211, 102, .45), inset 0 -3px 0 rgba(0, 0, 0, .15); }
+      50%      { box-shadow: 0 10px 50px rgba(37, 211, 102, .8), 0 0 0 6px rgba(37, 211, 102, .12), inset 0 -3px 0 rgba(0, 0, 0, .15); }
+    }
+
+    /* ---------- Footer ---------- */
+    .footer {
+      padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, .08);
+      font-size: 12.5px; line-height: 1.6; color: #7fa596;
+    }
+    .footer .loc { display: inline-flex; align-items: center; gap: 6px; color: #cfe9dd; font-weight: 600; margin-bottom: 4px; }
+    .footer .loc svg { width: 14px; height: 14px; fill: none; stroke: var(--gold); stroke-width: 2; }
+
+    /* ---------- Floating WhatsApp button ---------- */
+    .fab {
+      position: fixed; right: 20px; bottom: 20px; z-index: 50;
+      width: 62px; height: 62px; border-radius: 50%;
+      background: var(--wa); display: grid; place-items: center;
+      box-shadow: 0 10px 30px rgba(37, 211, 102, .55);
+      animation: fabpulse 2s infinite;
+      transition: transform .2s ease;
+    }
+    .fab:hover { transform: scale(1.1) rotate(-8deg); }
+    .fab svg { width: 34px; height: 34px; fill: #fff; }
+    .fab .tip {
+      position: absolute; right: 74px; white-space: nowrap;
+      background: #fff; color: #0b2a1f; font: 700 13px "Outfit", sans-serif;
+      padding: 8px 12px; border-radius: 10px; box-shadow: 0 6px 20px rgba(0,0,0,.3);
+      animation: tipIn 6s ease-in-out infinite;
+    }
+    .fab .tip::after { content: ""; position: absolute; right: -6px; top: 50%; transform: translateY(-50%); border: 6px solid transparent; border-left-color: #fff; border-right: 0; }
+    @keyframes fabpulse {
+      0% { box-shadow: 0 10px 30px rgba(37, 211, 102, .55), 0 0 0 0 rgba(37, 211, 102, .6); }
+      70% { box-shadow: 0 10px 30px rgba(37, 211, 102, .55), 0 0 0 18px rgba(37, 211, 102, 0); }
+      100% { box-shadow: 0 10px 30px rgba(37, 211, 102, .55), 0 0 0 0 rgba(37, 211, 102, 0); }
+    }
+    @keyframes tipIn { 0%, 15% { opacity: 0; transform: translateX(8px); } 25%, 75% { opacity: 1; transform: none; } 85%, 100% { opacity: 0; transform: translateX(8px); } }
+
+
+    @media (max-width: 420px) {
+      .container { padding: 34px 20px 24px; }
+      .btn { font-size: 13px; padding: 17px 14px; gap: 8px; white-space: nowrap; }
+      .btn svg { width: 22px; height: 22px; }
+      .btn .arrow { display: none; }
+      .fab { width: 56px; height: 56px; right: 14px; bottom: 14px; }
+      .fab .tip { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .benefits li { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Reusable WhatsApp glyph -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </symbol>
+  </svg>
+
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+  </div>
+  <div class="grid" aria-hidden="true"></div>
+  <div class="floaters" id="floaters" aria-hidden="true"></div>
+
+  <main class="card-wrap">
+    <div class="container">
+      <div class="hero-icon" aria-hidden="true">
+        <span class="ring"></span><span class="ring"></span><span class="ring"></span>
+        <div class="badge"><svg><use href="#wa"/></svg></div>
+        <span class="online">VIP</span>
+      </div>
+
+      <div class="brand">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16 3 6l5.5 4L12 4l3.5 6L21 6l-2 10H5Zm0 2h14v2H5v-2Z"/></svg>
+        Mr. Pluto
+      </div>
+
+      <h1>Join Our Official <span class="shine">Premium Codes</span> WhatsApp Group</h1>
+
+      <p class="description">
+        Get instant access to verified premium codes, daily drops, and exclusive member updates straight on WhatsApp.
+      </p>
+
+      <div class="live"><span class="dot"></span> Group is active &bull; New codes drop daily</div>
+
+      <ul class="benefits">
+        <li>
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+          <span><strong>Daily Premium Codes</strong>Get real-time alerts as soon as fresh codes drop.</span>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span><strong>Verified &amp; Reliable</strong>Curated updates with fast support when you need help.</span>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <span><strong>VIP Community Access</strong>Exclusive offers shared only inside our WhatsApp group.</span>
+        </li>
+      </ul>
+
+      <a href="https://chat.whatsapp.com/CYiTOTcucJiA7SiEz00u6R" class="btn">
+        <svg aria-hidden="true"><use href="#wa"/></svg>
+        Join WhatsApp Group Now
+        <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+
+      <div class="footer">
+        <p class="loc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          Hosted by Mr. Pluto &bull; Nairobi, Kenya
+        </p>
+        <p>Tap the button above to open WhatsApp. You can leave the group anytime.</p>
+      </div>
+    </div>
+  </main>
+
+  <a href="https://chat.whatsapp.com/CYiTOTcucJiA7SiEz00u6R" class="fab" aria-label="Join on WhatsApp">
+    <span class="tip">Join us on WhatsApp!</span>
+    <svg aria-hidden="true"><use href="#wa"/></svg>
+  </a>
+
+
+  <script>
+    // Floating WhatsApp icons in the background
+    (function () {
+      var wrap = document.getElementById('floaters');
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      for (var i = 0; i < 14; i++) {
+        var s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+        var u = document.createElementNS('http://www.w3.org/2000/svg', 'use');
+        u.setAttribute('href', '#wa');
+        s.appendChild(u);
+        var size = 18 + Math.random() * 34;
+        s.setAttribute('width', size);
+        s.setAttribute('height', size);
+        s.style.left = (Math.random() * 100) + '%';
+        s.style.animationDuration = (14 + Math.random() * 16) + 's';
+        s.style.animationDelay = (-Math.random() * 30) + 's';
+        wrap.appendChild(s);
+      }
+    })();
+
+  </script>
+</body>
+</html>
